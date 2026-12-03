@@ -1,424 +1,599 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sujal Javia — Technology Delivery Manager</title>
-<meta name="description" content="Sujal Javia — Technology Delivery Manager with 12+ years in project delivery, business analysis, QA and SAP Business One ERP implementation. Ahmedabad, India.">
-<meta property="og:title" content="Sujal Javia — Technology Delivery Manager">
-<meta property="og:description" content="12+ years delivering tax technology products and ERP implementations. Project, program and delivery management.">
-<meta property="og:type" content="profile">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --navy: #1f3a68;
-    --navy-deep: #13264a;
-    --accent: #e0a63a;
-    --ink: #1a2233;
-    --muted: #5b6577;
-    --line: #e3e7ee;
-    --bg: #ffffff;
-    --bg-soft: #f5f7fb;
-    --radius: 14px;
-    --max: 1080px;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body {
-    font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-    color: var(--ink); background: var(--bg); line-height: 1.6; font-size: 16px;
-    -webkit-font-smoothing: antialiased;
-  }
-  a { color: inherit; }
-  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+  <meta charset="UTF-8" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sujal-javia.github.io/" />
+  <meta property="og:title" content="Sujal Javia — Portfolio" />
+  <meta property="og:description" content="Technology Delivery Manager at BDO India. 12+ years across project delivery, business analysis, QA and SAP Business One ERP." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sujal Javia — Technology Delivery Manager with 12+ years in project delivery, business analysis, QA and ERP implementation. Ahmedabad, India." />
+  <title>Sujal Javia — Technology Delivery Manager</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --white:#ffffff; --off:#f7f6f3; --ink:#0c0b09; --ink-2:#252320;
+      --ink-3:#6b6760; --ink-4:#b5b1a9; --ink-5:#e2dfd9;
+      --rule:rgba(12,11,9,0.09);
+      --serif:'Cormorant',Georgia,serif; --sans:'Outfit',sans-serif;
+      --ease:cubic-bezier(0.22,1,0.36,1);
+    }
+    html { scroll-behavior:smooth; }
+    body { background:var(--white);color:var(--ink);font-family:var(--sans);font-weight:300;-webkit-font-smoothing:antialiased;overflow-x:hidden; }
 
-  /* Nav */
-  nav {
-    position: sticky; top: 0; z-index: 50;
-    background: rgba(255,255,255,.9); backdrop-filter: blur(10px);
-    border-bottom: 1px solid var(--line);
-  }
-  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
-  .logo { font-weight: 800; letter-spacing: .5px; text-decoration: none; color: var(--navy); font-size: 18px; }
-  .logo span { color: var(--accent); }
-  .nav-links { display: flex; gap: 26px; list-style: none; }
-  .nav-links a { text-decoration: none; font-size: 14px; font-weight: 500; color: var(--muted); transition: color .2s; }
-  .nav-links a:hover { color: var(--navy); }
-  .menu-btn { display: none; background: none; border: 0; font-size: 24px; cursor: pointer; color: var(--navy); }
+    /* NAV */
+    nav { position:fixed;top:0;left:0;right:0;z-index:400;height:68px;display:flex;align-items:center;justify-content:space-between;padding:0 4rem;background:rgba(255,255,255,.93);backdrop-filter:blur(18px);border-bottom:1px solid var(--rule); }
+    .nav-logo { font-family:var(--serif);font-size:1.15rem;font-weight:400;color:var(--ink);text-decoration:none;letter-spacing:.02em; }
+    .nav-logo em { font-style:italic;color:var(--ink-3); }
+    .nav-links { display:flex;gap:1.4rem;list-style:none; }
+    .nav-links a { font-size:.58rem;font-weight:300;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-3);text-decoration:none;position:relative;transition:color .25s; }
+    .nav-links a::after { content:'';position:absolute;bottom:-2px;left:0;right:0;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease); }
+    .nav-links a:hover { color:var(--ink); }
+    .nav-links a:hover::after { transform:scaleX(1); }
+    .nav-badge { display:flex;align-items:center;gap:.55rem;font-size:.56rem;font-weight:300;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3); }
+    .badge-dot { width:6px;height:6px;background:#4caf7d;border-radius:50%;animation:dp 2.5s ease-in-out infinite; }
+    @keyframes dp { 0%,100%{opacity:1} 50%{opacity:.4} }
 
-  /* Hero */
-  .hero {
-    background: radial-gradient(1200px 500px at 85% -10%, rgba(224,166,58,.18), transparent 60%),
-                linear-gradient(160deg, var(--navy-deep), var(--navy));
-    color: #fff; padding: 96px 0 88px;
-  }
-  .eyebrow { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase;
-    color: var(--accent); margin-bottom: 18px; }
-  .hero h1 { font-family: "Fraunces", Georgia, serif; font-size: clamp(42px, 7vw, 72px); line-height: 1.05; margin-bottom: 18px; }
-  .hero .role { font-size: clamp(18px, 2.4vw, 22px); font-weight: 500; opacity: .92; max-width: 760px; }
-  .hero .loc { margin-top: 12px; font-size: 15px; opacity: .7; }
-  .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
-  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 22px; border-radius: 999px;
-    font-weight: 600; font-size: 15px; text-decoration: none; transition: transform .15s, box-shadow .15s, background .2s; }
-  .btn:hover { transform: translateY(-2px); }
-  .btn-primary { background: var(--accent); color: var(--navy-deep); box-shadow: 0 8px 24px rgba(224,166,58,.35); }
-  .btn-ghost { border: 1.5px solid rgba(255,255,255,.4); color: #fff; }
-  .btn-ghost:hover { background: rgba(255,255,255,.1); }
+    /* HAMBURGER */
+    .nav-hamburger { display:none;flex-direction:column;justify-content:center;gap:5px;width:32px;height:32px;background:none;border:none;padding:0;cursor:pointer; }
+    .nav-hamburger span { display:block;width:22px;height:1px;background:var(--ink);transition:all .3s var(--ease);transform-origin:center; }
+    .nav-hamburger.open span:nth-child(1) { transform:translateY(6px) rotate(45deg); }
+    .nav-hamburger.open span:nth-child(2) { opacity:0;transform:scaleX(0); }
+    .nav-hamburger.open span:nth-child(3) { transform:translateY(-6px) rotate(-45deg); }
+    .nav-drawer { display:none;position:fixed;top:68px;left:0;right:0;z-index:399;background:rgba(255,255,255,.98);backdrop-filter:blur(18px);border-bottom:1px solid var(--rule);padding:1.5rem 2rem 2rem;flex-direction:column;gap:0;transform:translateY(-8px);opacity:0;transition:transform .35s var(--ease),opacity .35s var(--ease); }
+    .nav-drawer.open { transform:translateY(0);opacity:1; }
+    .nav-drawer:not(.open) { pointer-events:none; }
+    .nav-drawer li { list-style:none;border-bottom:1px solid var(--rule); }
+    .nav-drawer li:last-child { border-bottom:none; }
+    .nav-drawer a { display:block;padding:.9rem 0;font-size:.7rem;font-weight:300;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);text-decoration:none;transition:color .2s; }
+    .nav-drawer a:hover { color:var(--ink); }
 
-  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 64px; }
-  .stat { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.12); border-radius: var(--radius); padding: 22px; }
-  .stat b { display: block; font-family: "Fraunces", Georgia, serif; font-size: 38px; color: var(--accent); line-height: 1.1; }
-  .stat span { font-size: 14px; opacity: .85; }
+    /* HERO */
+    #hero { min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 3rem;position:relative;overflow:hidden; }
+    .hero-bg-text { position:absolute;font-family:var(--serif);font-size:22vw;font-weight:400;color:rgba(12,11,9,.03);top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none;user-select:none;white-space:nowrap;letter-spacing:-.03em; }
+    .hero-inner { position:relative;z-index:1;max-width:820px; }
+    .hero-eyebrow { display:inline-flex;align-items:center;gap:1.1rem;font-size:.58rem;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-4);font-weight:300;margin-bottom:2.2rem; }
+    .ey-line { width:2.8rem;height:1px;background:var(--ink-4); }
+    .hero-name { font-family:var(--serif);font-size:clamp(4rem,11vw,9rem);font-weight:300;line-height:.9;letter-spacing:-.025em;color:var(--ink);margin-bottom:.15em; }
+    .hero-name-sub { font-style:italic;font-weight:300;display:block;color:var(--ink-3); }
+    .hero-vline { width:1px;height:3.5rem;background:linear-gradient(to bottom,var(--ink-4),transparent);margin:2.5rem auto; }
+    .hero-roles { display:flex;align-items:center;justify-content:center;gap:1.2rem;flex-wrap:wrap;margin-bottom:3.5rem; }
+    .role-chip { font-size:.56rem;letter-spacing:.18em;text-transform:uppercase;font-weight:300;color:var(--ink-3);padding:.35rem 1rem;border:1px solid var(--ink-5);transition:border-color .25s,color .25s; }
+    .role-chip:hover { border-color:var(--ink-3);color:var(--ink); }
+    .hero-ctas { display:flex;gap:1rem;justify-content:center;flex-wrap:wrap; }
+    .hero-cta { display:inline-block;font-size:.58rem;font-weight:400;letter-spacing:.26em;text-transform:uppercase;color:var(--white);background:var(--ink);text-decoration:none;padding:1.1rem 3.2rem;border:1px solid var(--ink);transition:background .3s,letter-spacing .3s,color .3s; }
+    .hero-cta:hover { background:var(--ink-2);letter-spacing:.32em; }
+    .hero-cta.ghost { background:transparent;color:var(--ink); }
+    .hero-cta.ghost:hover { background:var(--ink);color:var(--white); }
+    .hero-scroll { position:absolute;bottom:2.5rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.65rem;font-size:.5rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-4); }
+    .scroll-bar { width:1px;height:3rem;background:linear-gradient(to bottom,var(--ink-4),transparent);animation:sb 2s ease-in-out infinite; }
+    @keyframes sb { 0%,100%{opacity:.4} 50%{opacity:1} }
 
-  /* Sections */
-  section { padding: 88px 0; }
-  section.soft { background: var(--bg-soft); }
-  .sec-label { font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
-  .sec-title { font-family: "Fraunces", Georgia, serif; font-size: clamp(30px, 4vw, 40px); color: var(--navy-deep); margin-bottom: 36px; line-height: 1.15; }
+    /* SHARED */
+    .wrap { max-width:880px;margin:0 auto;padding:0 4rem; }
+    .section-eye { font-size:.55rem;letter-spacing:.28em;text-transform:uppercase;color:var(--ink-4);font-weight:300;margin-bottom:1.3rem; }
+    .section-title { font-family:var(--serif);font-size:clamp(2.8rem,5vw,4.2rem);font-weight:300;line-height:1.02;letter-spacing:-.02em;color:var(--ink); }
+    .section-title em { font-style:italic;color:var(--ink-3); }
+    .s-rule { width:2.2rem;height:1px;background:var(--ink);margin-top:1.6rem; }
+    .s-rule.center { margin-left:auto;margin-right:auto; }
+    section { scroll-margin-top:68px; }
 
-  /* About */
-  .about-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 48px; align-items: start; }
-  .about-grid p { color: var(--muted); font-size: 17px; margin-bottom: 16px; }
-  .about-grid p strong { color: var(--ink); }
-  .seeking { background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: var(--radius); padding: 26px; }
-  .seeking h3 { font-size: 15px; text-transform: uppercase; letter-spacing: 1px; color: var(--navy); margin-bottom: 12px; }
-  .seeking ul { list-style: none; }
-  .seeking li { padding: 8px 0; border-bottom: 1px dashed var(--line); font-weight: 500; }
-  .seeking li:last-child { border-bottom: 0; }
-  .seeking .path { margin-top: 14px; font-size: 14px; color: var(--muted); }
+    /* ABOUT */
+    #about { padding:9rem 0;border-top:1px solid var(--rule); }
+    .about-grid { display:grid;grid-template-columns:1.05fr 1fr;gap:7rem;align-items:start;margin-top:5rem; }
+    .about-text p { font-size:1rem;line-height:2;color:var(--ink-3);margin-bottom:1.1rem; }
+    .about-text p:last-child { margin-bottom:0; }
+    .about-text strong { font-weight:400;color:var(--ink); }
+    .stat-row { border-top:1px solid var(--rule);padding:1.8rem 0; }
+    .stat-row:last-child { border-bottom:1px solid var(--rule); }
+    .stat-num { font-family:var(--serif);font-size:3rem;font-weight:300;line-height:1;color:var(--ink);margin-bottom:.3rem; }
+    .stat-lbl { font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-3);font-weight:300; }
 
-  /* Timeline */
-  .timeline { position: relative; padding-left: 32px; }
-  .timeline::before { content: ""; position: absolute; left: 7px; top: 6px; bottom: 6px; width: 2px; background: var(--line); }
-  .job { position: relative; margin-bottom: 26px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 28px;
-    transition: box-shadow .2s, transform .2s; }
-  .job:hover { box-shadow: 0 12px 32px rgba(19,38,74,.08); transform: translateY(-2px); }
-  .job::before { content: ""; position: absolute; left: -32px; top: 30px; width: 16px; height: 16px; border-radius: 50%;
-    background: #fff; border: 3px solid var(--navy); }
-  .job.current::before { background: var(--accent); border-color: var(--accent); box-shadow: 0 0 0 5px rgba(224,166,58,.2); }
-  .job-head { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 4px; }
-  .job h3 { font-size: 19px; color: var(--navy-deep); }
-  .date { font-size: 14px; font-weight: 600; color: var(--navy); background: var(--bg-soft); padding: 3px 12px; border-radius: 999px; white-space: nowrap; height: fit-content; }
-  .company { color: var(--muted); font-size: 15px; margin-bottom: 14px; }
-  .company b { color: var(--ink); font-weight: 600; }
-  .job ul { padding-left: 18px; color: #3a4456; }
-  .job li { margin-bottom: 6px; }
-  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
-  .tag { font-size: 13px; padding: 4px 11px; border-radius: 6px; background: var(--bg-soft); color: var(--navy); font-weight: 500; border: 1px solid var(--line); }
+    /* EXPERIENCE */
+    #experience { padding:9rem 0;background:var(--off);border-top:1px solid var(--rule); }
+    .exp-list { margin-top:5rem; }
+    .exp-item { display:grid;grid-template-columns:9rem 1fr;gap:3rem;border-top:1px solid var(--rule);padding:2.8rem 0; }
+    .exp-item:last-child { border-bottom:1px solid var(--rule); }
+    .exp-period { font-size:.62rem;letter-spacing:.1em;color:var(--ink-4);font-weight:300;padding-top:.3rem;line-height:1.7; }
+    .exp-company { font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-4);margin-bottom:.6rem;font-weight:300; }
+    .exp-role { font-family:var(--serif);font-size:1.55rem;font-weight:400;color:var(--ink);margin-bottom:.7rem;line-height:1.1; }
+    .exp-desc { font-size:.92rem;line-height:1.95;color:var(--ink-3);max-width:560px; }
+    .exp-desc+.exp-desc { margin-top:.7rem; }
+    .exp-tags { display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1.1rem; }
+    .exp-tag { font-size:.55rem;letter-spacing:.1em;text-transform:uppercase;padding:.22rem .65rem;border:1px solid var(--ink-5);color:var(--ink-4);font-weight:300;transition:all .2s; }
+    .exp-item:hover .exp-tag { border-color:var(--ink-4);color:var(--ink-3); }
 
-  /* Products */
-  .products { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-  .product-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 30px; }
-  .product-card .icon { width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; font-size: 22px;
-    background: linear-gradient(135deg, var(--navy), var(--navy-deep)); color: var(--accent); margin-bottom: 16px; }
-  .product-card h3 { font-size: 20px; color: var(--navy-deep); margin-bottom: 6px; }
-  .product-card p { color: var(--muted); font-size: 15px; margin-bottom: 16px; }
-  .highlight-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 24px; }
-  .hl { background: var(--navy-deep); color: #fff; border-radius: var(--radius); padding: 22px; }
-  .hl b { display: block; color: var(--accent); font-size: 15px; margin-bottom: 4px; }
-  .hl span { font-size: 14px; opacity: .85; }
+    /* PROJECTS */
+    #projects { padding:9rem 0;border-top:1px solid var(--rule); }
+    .proj-list { margin-top:5rem; }
+    .proj-item { display:grid;grid-template-columns:3rem 1fr 6rem;gap:2.5rem;border-top:1px solid var(--rule);padding:3rem 0;position:relative;align-items:start; }
+    .proj-item:last-child { border-bottom:1px solid var(--rule); }
+    .proj-item::after { content:'';position:absolute;bottom:0;left:0;right:0;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease);pointer-events:none; }
+    .proj-item:hover::after { transform:scaleX(1); }
+    .proj-num { font-family:var(--serif);font-style:italic;font-size:.8rem;color:var(--ink-4);padding-top:.35rem; }
+    .proj-name { font-family:var(--serif);font-size:1.7rem;font-weight:400;letter-spacing:-.01em;color:var(--ink);margin-bottom:.65rem;line-height:1.1; }
+    .proj-desc { font-size:.92rem;line-height:1.95;color:var(--ink-3);max-width:520px;margin-bottom:1.1rem; }
+    .proj-pills { display:flex;gap:.4rem;flex-wrap:wrap; }
+    .pill { font-size:.52rem;letter-spacing:.12em;text-transform:uppercase;font-weight:300;padding:.2rem .6rem;border:1px solid var(--rule);color:var(--ink-4); }
+    .proj-link { text-align:right;padding-top:.35rem;font-size:.55rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-4); }
 
-  /* Skills */
-  .skills { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
-  .skill-group { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; }
-  .skill-group h3 { font-size: 16px; color: var(--navy-deep); margin-bottom: 14px; display: flex; align-items: center; gap: 10px; }
-  .skill-group h3::before { content: ""; width: 10px; height: 10px; border-radius: 3px; background: var(--accent); }
+    /* PORTFOLIO (product families) */
+    #portfolio { padding:9rem 0;background:var(--off);border-top:1px solid var(--rule); }
+    .tools-intro { font-size:.88rem;line-height:2;color:var(--ink-3);max-width:620px;margin-top:1.5rem; }
+    .tools-intro strong { font-weight:400;color:var(--ink); }
+    .agent-cards { display:flex;flex-direction:column;margin-top:5rem;border-top:1px solid var(--rule); }
+    .agent-card { padding:3.2rem 0;border-bottom:1px solid var(--rule);position:relative; }
+    .agent-card::after { content:'';position:absolute;bottom:0;left:0;right:0;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease);pointer-events:none; }
+    .agent-card:hover::after { transform:scaleX(1); }
+    .agent-card-head { display:flex;align-items:center;gap:1.5rem;margin-bottom:1rem; }
+    .agent-card-num { font-family:var(--serif);font-style:italic;font-size:.8rem;color:var(--ink-4); }
+    .agent-card-label { font-size:.55rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-4);font-weight:300; }
+    .agent-card-title { font-family:var(--serif);font-size:1.8rem;font-weight:400;letter-spacing:-.01em;color:var(--ink);margin-bottom:.85rem;line-height:1.1; }
+    .agent-card-desc { font-size:.92rem;line-height:2;color:var(--ink-3);max-width:680px;margin-bottom:1.8rem; }
+    .agent-card-details { border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin-bottom:1.5rem; }
+    .agent-detail-row { display:grid;grid-template-columns:9rem 1fr;gap:2rem;padding:.85rem 0;border-bottom:1px solid var(--rule); }
+    .agent-detail-row:last-child { border-bottom:none; }
+    .detail-key { font-size:.55rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-4);font-weight:300;padding-top:.05rem; }
+    .detail-val { font-size:.78rem;color:var(--ink-3);font-weight:300;line-height:1.7; }
+    .agent-pills { display:flex;gap:.45rem;flex-wrap:wrap; }
+    .a-pill { font-size:.52rem;letter-spacing:.1em;text-transform:uppercase;padding:.2rem .6rem;border:1px solid var(--ink-5);color:var(--ink-4);font-weight:300;transition:all .2s; }
+    .agent-card:hover .a-pill { border-color:var(--ink-4);color:var(--ink-3); }
 
-  /* Tools */
-  .tools { display: grid; gap: 14px; }
-  .tool-row { display: grid; grid-template-columns: 200px 1fr; gap: 16px; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--line); }
-  .tool-row:last-child { border-bottom: 0; }
-  .tool-row h4 { font-size: 15px; color: var(--navy); }
+    /* SKILLS */
+    #skills { padding:9rem 0;border-top:1px solid var(--rule); }
+    .skills-grid { margin-top:5rem;border-top:1px solid var(--rule); }
+    .skill-row { display:grid;grid-template-columns:10rem 8rem 1fr;gap:2.5rem;border-bottom:1px solid var(--rule);padding:1.5rem 0;align-items:center;transition:background .2s; }
+    .skill-row:hover { background:rgba(12,11,9,.02); }
+    .sk-cat { font-size:.55rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-4);font-weight:300; }
+    .sk-name { font-family:var(--serif);font-size:1.05rem;font-weight:400;color:var(--ink); }
+    .sk-tags { display:flex;flex-wrap:wrap;gap:.4rem; }
+    .sk-tag { font-size:.58rem;letter-spacing:.08em;padding:.22rem .65rem;border:1px solid var(--ink-5);color:var(--ink-3);font-weight:300;transition:all .2s; }
+    .skill-row:hover .sk-tag { border-color:var(--ink-4);color:var(--ink-2); }
 
-  /* Certs & Edu */
-  .two-col { display: grid; grid-template-columns: 1.3fr 1fr; gap: 32px; }
-  .cert-list { list-style: none; display: grid; gap: 12px; }
-  .cert-list li { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; display: flex; gap: 12px; align-items: center; font-weight: 500; }
-  .cert-list li::before { content: "✓"; color: #fff; background: var(--navy); width: 24px; height: 24px; flex-shrink: 0; border-radius: 50%; display: grid; place-items: center; font-size: 13px; }
-  .cert-list small { display: block; color: var(--muted); font-weight: 400; font-size: 13px; }
-  .edu-card { background: linear-gradient(160deg, var(--navy-deep), var(--navy)); color: #fff; border-radius: var(--radius); padding: 30px; }
-  .edu-card .yr { color: var(--accent); font-weight: 700; font-size: 14px; letter-spacing: 1px; }
-  .edu-card h3 { font-family: "Fraunces", Georgia, serif; font-size: 24px; margin: 10px 0; line-height: 1.25; }
-  .edu-card p { opacity: .8; }
+    /* CERTS */
+    #certs { padding:9rem 0;background:var(--off);border-top:1px solid var(--rule); }
+    .certs-list { margin-top:5rem;border-top:1px solid var(--rule); }
+    .cert-row { display:grid;grid-template-columns:2.2rem 1fr auto;gap:2rem;align-items:baseline;border-bottom:1px solid var(--rule);padding:1.55rem 0;transition:background .2s; }
+    .cert-row:hover { background:rgba(12,11,9,.018); }
+    .cert-row-num { font-family:var(--serif);font-style:italic;font-size:.75rem;color:var(--ink-4); }
+    .cert-row-name { font-family:var(--serif);font-size:1.05rem;font-weight:400;color:var(--ink);line-height:1.25;margin-bottom:.22rem; }
+    .cert-row-issuer { font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-4);font-weight:300; }
+    .cert-row-date { font-size:.56rem;letter-spacing:.1em;color:var(--ink-4);font-weight:300;text-align:right;white-space:nowrap; }
+    .edu-block { margin-top:4rem;text-align:center; }
+    .edu-block .section-eye { margin-bottom:1rem; }
+    .edu-degree { font-family:var(--serif);font-size:1.7rem;font-weight:400;line-height:1.2;color:var(--ink); }
+    .edu-degree em { color:var(--ink-3); }
+    .edu-meta { font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-4);margin-top:.8rem; }
 
-  /* Contact */
-  .contact { background: linear-gradient(160deg, var(--navy-deep), var(--navy)); color: #fff; text-align: center; }
-  .contact .sec-title { color: #fff; }
-  .contact p { opacity: .85; max-width: 600px; margin: -16px auto 32px; font-size: 17px; }
-  .contact .hero-ctas { justify-content: center; }
-  footer { background: var(--navy-deep); color: rgba(255,255,255,.55); text-align: center; padding: 22px; font-size: 13px; border-top: 1px solid rgba(255,255,255,.08); }
+    /* CONTACT */
+    #contact { padding:9rem 0 7rem;background:var(--ink);border-top:1px solid var(--rule); }
+    #contact .section-eye { color:rgba(255,255,255,.25); }
+    #contact .section-title { color:var(--white); }
+    #contact .section-title em { color:rgba(255,255,255,.38); }
+    #contact .s-rule { background:rgba(255,255,255,.18); }
+    .contact-sub { font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.3);text-align:center;margin-top:1.2rem;font-weight:200;line-height:1.9; }
+    .contact-grid { display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.07);margin-top:5rem; }
+    .c-item { background:var(--ink);padding:2rem 1.75rem;text-decoration:none;display:block;transition:background .3s;position:relative;overflow:hidden; }
+    .c-item::before { content:'';position:absolute;top:0;left:0;right:0;height:1px;background:rgba(255,255,255,.55);transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease); }
+    .c-item:hover { background:rgba(255,255,255,.045); }
+    .c-item:hover::before { transform:scaleX(1); }
+    .c-type { font-size:.52rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.25);margin-bottom:.8rem;font-weight:300; }
+    .c-val { font-size:.62rem;font-weight:300;color:rgba(255,255,255,.65);letter-spacing:.01em;word-break:break-word; }
+    .c-arr { font-size:.9rem;color:rgba(255,255,255,.18);position:absolute;top:2rem;right:1.75rem;transition:all .3s; }
+    .c-item:hover .c-arr { color:rgba(255,255,255,.6);transform:translate(3px,-3px); }
 
-  /* Reveal */
-  .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
-  .reveal.in { opacity: 1; transform: none; }
-  @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+    footer { background:var(--ink);border-top:1px solid rgba(255,255,255,.06);padding:1.8rem 4.5rem;display:flex;justify-content:space-between;align-items:center; }
+    footer p { font-size:.55rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.2); }
 
-  /* Responsive */
-  @media (max-width: 860px) {
-    .stats { grid-template-columns: repeat(2, 1fr); }
-    .about-grid, .products, .skills, .two-col { grid-template-columns: 1fr; }
-    .highlight-row { grid-template-columns: 1fr; }
-    .tool-row { grid-template-columns: 1fr; gap: 8px; }
-    .menu-btn { display: block; }
-    .nav-links { display: none; position: absolute; top: 64px; left: 0; right: 0; background: #fff; flex-direction: column; gap: 0;
-      border-bottom: 1px solid var(--line); }
-    .nav-links.open { display: flex; }
-    .nav-links a { display: block; padding: 14px 24px; }
-    section { padding: 64px 0; }
-  }
-  @media print {
-    nav, .hero-ctas, .contact { display: none; }
-    .reveal { opacity: 1; transform: none; }
-  }
-</style>
+    /* REVEAL */
+    [data-r] { opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease); }
+    [data-r].on { opacity:1;transform:none; }
+    [data-r][data-d="1"]{transition-delay:.1s}[data-r][data-d="2"]{transition-delay:.2s}
+    [data-r][data-d="3"]{transition-delay:.3s}[data-r][data-d="4"]{transition-delay:.4s}
+    [data-r][data-d="5"]{transition-delay:.5s}
+    @media (prefers-reduced-motion: reduce) { [data-r] { opacity:1;transform:none;transition:none; } html { scroll-behavior:auto; } }
+
+    @media(max-width:768px){
+      nav{padding:0 1.5rem;} .nav-badge{display:none;} .nav-links{display:none;} .nav-hamburger{display:flex;} .wrap{padding:0 1.5rem;}
+      .about-grid{grid-template-columns:1fr;gap:3rem;}
+      .exp-item{grid-template-columns:1fr;gap:1rem;}
+      .exp-period br{display:none;} .exp-period .ft{display:none;}
+      .proj-item{grid-template-columns:2.2rem 1fr;gap:1.2rem;} .proj-link{display:none;}
+      .agent-detail-row{grid-template-columns:1fr;gap:.3rem;}
+      .skill-row{grid-template-columns:7rem 1fr;gap:1.5rem;} .sk-name{display:none;}
+      .cert-row{grid-template-columns:2.2rem 1fr;gap:1rem;} .cert-row-date{display:none;}
+      .contact-grid{grid-template-columns:1fr;}
+      footer{flex-direction:column;gap:.5rem;text-align:center;padding:1.5rem;}
+    }
+  </style>
 </head>
 <body>
 
+<!-- NAV -->
 <nav>
-  <div class="wrap">
-    <a href="#top" class="logo">SJ<span>.</span></a>
-    <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#products">Products</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#credentials">Credentials</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
+  <a href="#hero" class="nav-logo">Sujal <em>Javia</em></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#portfolio">Products</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#certs">Certifications</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-badge"><div class="badge-dot"></div>Delivery @ BDO</div>
+  <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
 </nav>
+<ul class="nav-drawer" id="nav-drawer">
+  <li><a href="#about" class="drawer-link">About</a></li>
+  <li><a href="#experience" class="drawer-link">Experience</a></li>
+  <li><a href="#projects" class="drawer-link">Projects</a></li>
+  <li><a href="#portfolio" class="drawer-link">Products</a></li>
+  <li><a href="#skills" class="drawer-link">Skills</a></li>
+  <li><a href="#certs" class="drawer-link">Certifications</a></li>
+  <li><a href="#contact" class="drawer-link">Contact</a></li>
+</ul>
 
-<header class="hero" id="top">
-  <div class="wrap">
-    <span class="eyebrow">Technology Delivery Manager</span>
-    <h1>Sujal Javia</h1>
-    <p class="role">Business Analysis &amp; QA &nbsp;·&nbsp; Project &amp; Program Management &nbsp;·&nbsp; SAP Business One ERP</p>
-    <p class="loc">📍 Ahmedabad, Gujarat, India</p>
-    <div class="hero-ctas">
-      <a class="btn btn-primary" href="mailto:sujaljavia.sj@gmail.com">Get in touch →</a>
-      <a class="btn btn-ghost" href="Sujal_Javia_Resume.pdf" download>Download résumé</a>
-      <a class="btn btn-ghost" href="https://www.linkedin.com/in/SujalJavia" target="_blank" rel="noopener">LinkedIn</a>
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-text">SJ</div>
+  <div class="hero-inner">
+    <div class="hero-eyebrow"><span class="ey-line"></span>Technology Delivery Manager<span class="ey-line"></span></div>
+    <h1 class="hero-name">Sujal<span class="hero-name-sub">Javia</span></h1>
+    <div class="hero-vline"></div>
+    <div class="hero-roles">
+      <span class="role-chip">Project &amp; Program Management</span>
+      <span class="role-chip">Business Analysis &amp; QA</span>
+      <span class="role-chip">SAP Business One</span>
+      <span class="role-chip">AI-Powered Delivery</span>
     </div>
-    <div class="stats">
-      <div class="stat"><b>12+</b><span>Years in delivery, BA, QA &amp; ERP</span></div>
-      <div class="stat"><b>30%</b><span>Process time cut with AI automation</span></div>
-      <div class="stat"><b>3</b><span>Enterprise projects delivered at BDO</span></div>
-      <div class="stat"><b>5+</b><span>Cross-functional team led</span></div>
+    <div class="hero-ctas">
+      <a href="#experience" class="hero-cta">View My Work</a>
+      <a href="Sujal_Javia_Resume.pdf" class="hero-cta ghost" download>Download Résumé</a>
     </div>
   </div>
-</header>
+  <div class="hero-scroll">Scroll<div class="scroll-bar"></div></div>
+</section>
 
+<!-- ABOUT -->
 <section id="about">
-  <div class="wrap about-grid reveal">
-    <div>
-      <div class="sec-label">About</div>
-      <h2 class="sec-title">Turning complex requirements into products that ship.</h2>
-      <p>I'm a technology delivery manager with <strong>12+ years of experience</strong> across project delivery, business analysis, quality assurance and ERP implementation.</p>
-      <p>As <strong>Manager at BDO India</strong>, I lead a cross-functional team spanning business analysis, QA and UI/UX, delivering <strong>Direct Tax and Indirect Tax (GST)</strong> technology products for senior stakeholders. Before that, I spent five years implementing <strong>SAP Business One</strong> for manufacturing and trading clients.</p>
-      <p>I use AI every day — Perplexity Pro, Claude, ChatGPT, Grok, Gemini and Microsoft Copilot — and train my team to do the same. That work has <strong>cut process time by 30%</strong>.</p>
-    </div>
-    <aside class="seeking">
-      <h3>Open to roles as</h3>
-      <ul>
-        <li>Project Manager</li>
-        <li>Program Manager</li>
-        <li>Delivery Manager</li>
-      </ul>
-      <p class="path">Building toward <strong>Head of Delivery</strong>.</p>
-    </aside>
-  </div>
-</section>
-
-<section id="experience" class="soft">
   <div class="wrap">
-    <div class="sec-label">Experience</div>
-    <h2 class="sec-title">Where I've delivered</h2>
-    <div class="timeline">
-
-      <article class="job current reveal">
-        <div class="job-head">
-          <h3>Manager, Tech Business Analyst and QA Manager</h3>
-          <span class="date">Nov 2022 – Present</span>
+    <div data-r>
+      <p class="section-eye">I — About</p>
+      <h2 class="section-title">Plan it right.<br><em>Deliver it well.</em></h2>
+      <div class="s-rule"></div>
+    </div>
+    <div class="about-grid">
+      <div data-r data-d="1">
+        <div class="about-text">
+          <p>I'm a technology delivery manager with <strong>12+ years of experience</strong> across project delivery, business analysis, quality assurance and ERP implementation.</p>
+          <p>As <strong>Manager at BDO India</strong>, I lead a cross-functional team spanning business analysis, QA and UI/UX, delivering <strong>Direct Tax and Indirect Tax (GST)</strong> technology products for senior stakeholders. Before that, I spent five years implementing <strong>SAP Business One</strong> for manufacturing and trading clients.</p>
+          <p>I use AI every day — Perplexity Pro, Claude, ChatGPT, Grok, Gemini and Microsoft Copilot — and train my team to do the same. I'm looking for <strong>Project, Program or Delivery Manager</strong> roles with a path to Head of Delivery.</p>
         </div>
-        <p class="company"><b>BDO India</b> · Ahmedabad</p>
-        <ul>
-          <li>Lead a cross-functional team of 5+ across business analysis, quality assurance and UI/UX, owning delivery of Direct and Indirect Tax technology products.</li>
-          <li>Delivered 3 enterprise projects: Tax Calendar, TDS (Tax Deducted at Source) and Private Client Servicing.</li>
-          <li>Reduced process time by 30% by introducing AI-powered automation across BA and QA workflows.</li>
-          <li>Use AI daily for research, requirement drafting, test case design and reporting; train the team on AI for speed, accuracy and productivity.</li>
-          <li>Direct the UI/UX team on product design and run regular progress reviews with domain experts and senior stakeholders.</li>
-        </ul>
-        <div class="tags"><span class="tag">Delivery Leadership</span><span class="tag">Tax Tech</span><span class="tag">AI Automation</span><span class="tag">Stakeholder Management</span></div>
-      </article>
-
-      <article class="job reveal">
-        <div class="job-head">
-          <h3>SAP Business One Manager</h3>
-          <span class="date">Jun 2020 – Oct 2022</span>
-        </div>
-        <p class="company"><b>Group Landmark</b> · Ahmedabad</p>
-        <ul>
-          <li>Led SAP Business One implementations and support for manufacturing and trading clients, managing end-to-end delivery within defined timelines.</li>
-          <li>Guided the team on system configuration and external add-on implementations; ran user training for enterprise clients.</li>
-          <li>Worked with stakeholders on requirement gathering, pre-sales demonstrations and technical feasibility assessments.</li>
-        </ul>
-        <div class="tags"><span class="tag">SAP B1</span><span class="tag">Team Lead</span><span class="tag">Pre-sales</span></div>
-      </article>
-
-      <article class="job reveal">
-        <div class="job-head">
-          <h3>SAP Business One Functional and Support Consultant</h3>
-          <span class="date">Sep 2019 – May 2020</span>
-        </div>
-        <p class="company"><b>Qnomix Technologies</b> · Ahmedabad</p>
-        <ul>
-          <li>Implemented end-to-end SAP Business One solutions on schedule as functional, pre-sales and support consultant.</li>
-          <li>Migrated client data from legacy systems to SAP Business One using the Data Transfer Workbench (DTW).</li>
-          <li>Delivered user training, external add-on implementation and API testing with Postman.</li>
-        </ul>
-        <div class="tags"><span class="tag">Data Migration</span><span class="tag">DTW</span><span class="tag">API Testing</span></div>
-      </article>
-
-      <article class="job reveal">
-        <div class="job-head">
-          <h3>SAP Certified Application Associate</h3>
-          <span class="date">Jul 2017 – Aug 2019</span>
-        </div>
-        <p class="company"><b>Uneecops Technologies</b> · Ahmedabad</p>
-        <ul>
-          <li>Delivered multiple manufacturing and trading projects as functional, pre-sales and support consultant.</li>
-          <li>Covered the Purchase, Sales and Production lifecycles in SAP Business One implementations.</li>
-        </ul>
-        <div class="tags"><span class="tag">Manufacturing</span><span class="tag">Trading</span><span class="tag">ERP Lifecycle</span></div>
-      </article>
-
-      <article class="job reveal">
-        <div class="job-head">
-          <h3>IT and Operations Executive</h3>
-          <span class="date">Jul 2014 – Jun 2017</span>
-        </div>
-        <p class="company"><b>Surya Health Care</b> · Rajkot</p>
-        <ul>
-          <li>Handled IT operations and supported business operations, tracking day-to-day sales and purchase transactions.</li>
-          <li>Coordinated with staff and clients on daily operations.</li>
-        </ul>
-      </article>
-
+      </div>
+      <div data-r data-d="2">
+        <div class="stat-row"><div class="stat-num">12+</div><div class="stat-lbl">Years in Delivery, BA, QA &amp; ERP</div></div>
+        <div class="stat-row"><div class="stat-num">30%</div><div class="stat-lbl">Process Time Cut with AI Automation</div></div>
+        <div class="stat-row"><div class="stat-num">3</div><div class="stat-lbl">Enterprise Projects Delivered at BDO</div></div>
+        <div class="stat-row"><div class="stat-num">5+</div><div class="stat-lbl">Cross-functional Team Led</div></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="products">
+<!-- EXPERIENCE -->
+<section id="experience">
   <div class="wrap">
-    <div class="sec-label">Product Portfolio</div>
-    <h2 class="sec-title">Tax technology I deliver at BDO India</h2>
-    <div class="products">
-      <div class="product-card reveal">
-        <div class="icon">₹</div>
-        <h3>Direct Tax &amp; Advisory</h3>
-        <p>Products that help clients and advisors manage income-tax obligations, audits and deadlines.</p>
-        <div class="tags"><span class="tag">Private Client Services</span><span class="tag">Tax Audit Report</span><span class="tag">TDS</span><span class="tag">Tax Calendar</span></div>
-      </div>
-      <div class="product-card reveal">
-        <div class="icon">§</div>
-        <h3>Indirect Tax (GST) &amp; Compliance</h3>
-        <p>GST and compliance platforms covering filings, e-invoicing, logistics documents and customs.</p>
-        <div class="tags"><span class="tag">E-GST</span><span class="tag">E-GSP (GST Suvidha Provider)</span><span class="tag">E-Invoice</span><span class="tag">E-Waybill</span><span class="tag">E-Customs</span><span class="tag">Compliance API</span></div>
-      </div>
+    <div data-r>
+      <p class="section-eye">II — Experience</p>
+      <h2 class="section-title">Where I've<br><em>delivered.</em></h2>
+      <div class="s-rule"></div>
     </div>
-    <div class="highlight-row">
-      <div class="hl reveal"><b>Tax Calendar</b><span>Enterprise project delivered</span></div>
-      <div class="hl reveal"><b>TDS</b><span>Enterprise project delivered</span></div>
-      <div class="hl reveal"><b>Private Client Servicing</b><span>Enterprise project delivered</span></div>
+    <div class="exp-list">
+      <div class="exp-item" data-r data-d="1">
+        <div class="exp-period">Nov 2022<br>— Present</div>
+        <div>
+          <div class="exp-company">BDO India · Ahmedabad</div>
+          <div class="exp-role">Manager, Tech Business Analyst and QA Manager</div>
+          <p class="exp-desc">Lead a cross-functional team of 5+ across business analysis, quality assurance and UI/UX, owning delivery of Direct Tax and Indirect Tax technology products for multiple stakeholders. Delivered 3 enterprise projects: Tax Calendar, TDS and Private Client Servicing.</p>
+          <p class="exp-desc">Reduced process time by 30% by introducing AI-powered automation across BA and QA workflows, and train the team to use AI for research, requirement drafting, test case design and reporting. Direct the UI/UX team on product design and run regular progress reviews with domain experts and senior stakeholders.</p>
+          <div class="exp-tags">
+            <span class="exp-tag">Delivery Leadership</span><span class="exp-tag">Business Analysis</span><span class="exp-tag">QA</span>
+            <span class="exp-tag">UI/UX</span><span class="exp-tag">Tax Technology</span><span class="exp-tag">AI Automation</span>
+          </div>
+        </div>
+      </div>
+      <div class="exp-item" data-r data-d="2">
+        <div class="exp-period">Jun 2020<br>— Oct 2022</div>
+        <div>
+          <div class="exp-company">Group Landmark · Ahmedabad</div>
+          <div class="exp-role">SAP Business One Manager</div>
+          <p class="exp-desc">Led SAP Business One implementations and support for manufacturing and trading clients, managing end-to-end project delivery within defined timelines. Guided the team on system configuration and external add-on implementations, and ran user training for enterprise clients.</p>
+          <p class="exp-desc">Worked with stakeholders on requirement gathering, pre-sales demonstrations and technical feasibility assessments.</p>
+          <div class="exp-tags">
+            <span class="exp-tag">SAP Business One</span><span class="exp-tag">Team Leadership</span><span class="exp-tag">Pre-sales</span><span class="exp-tag">User Training</span>
+          </div>
+        </div>
+      </div>
+      <div class="exp-item" data-r data-d="3">
+        <div class="exp-period">Sep 2019<br>— May 2020</div>
+        <div>
+          <div class="exp-company">Qnomix Technologies · Ahmedabad</div>
+          <div class="exp-role">SAP Business One Functional and Support Consultant</div>
+          <p class="exp-desc">Implemented end-to-end SAP Business One solutions on schedule as functional, pre-sales and support consultant. Migrated client data from legacy systems using the Data Transfer Workbench, and delivered user training, add-on implementation and API testing with Postman.</p>
+          <div class="exp-tags">
+            <span class="exp-tag">Data Migration</span><span class="exp-tag">DTW</span><span class="exp-tag">Postman</span><span class="exp-tag">API Testing</span>
+          </div>
+        </div>
+      </div>
+      <div class="exp-item" data-r data-d="4">
+        <div class="exp-period">Jul 2017<br>— Aug 2019</div>
+        <div>
+          <div class="exp-company">Uneecops Technologies · Ahmedabad</div>
+          <div class="exp-role">SAP Certified Application Associate</div>
+          <p class="exp-desc">Delivered multiple manufacturing and trading projects as functional, pre-sales and support consultant, covering the Purchase, Sales and Production lifecycles in SAP Business One.</p>
+          <div class="exp-tags">
+            <span class="exp-tag">Manufacturing</span><span class="exp-tag">Trading</span><span class="exp-tag">ERP Lifecycle</span>
+          </div>
+        </div>
+      </div>
+      <div class="exp-item" data-r data-d="5">
+        <div class="exp-period">Jul 2014<br>— Jun 2017</div>
+        <div>
+          <div class="exp-company">Surya Health Care · Rajkot</div>
+          <div class="exp-role">IT and Operations Executive</div>
+          <p class="exp-desc">Handled IT operations and supported business operations, tracking day-to-day sales and purchase transactions, and coordinated with staff and clients on daily operations.</p>
+          <div class="exp-tags">
+            <span class="exp-tag">IT Operations</span><span class="exp-tag">Business Operations</span>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="skills" class="soft">
+<!-- PROJECTS -->
+<section id="projects">
   <div class="wrap">
-    <div class="sec-label">Core Skills</div>
-    <h2 class="sec-title">What I bring to a team</h2>
-    <div class="skills">
-      <div class="skill-group reveal">
-        <h3>Project &amp; Program Management</h3>
-        <div class="tags"><span class="tag">Project Management</span><span class="tag">Program Management</span><span class="tag">Project Planning</span><span class="tag">Scope Management</span><span class="tag">Timeline Management</span><span class="tag">Risk Management</span><span class="tag">Resource Management</span><span class="tag">Budget Management</span><span class="tag">Delivery Governance</span><span class="tag">Performance Reporting</span></div>
-      </div>
-      <div class="skill-group reveal">
-        <h3>Leadership</h3>
-        <div class="tags"><span class="tag">Team Leadership</span><span class="tag">People Management</span><span class="tag">Mentoring &amp; Coaching</span><span class="tag">Cross-functional Collaboration</span><span class="tag">Stakeholder Management</span><span class="tag">Change Management</span><span class="tag">Strategic Planning</span></div>
-      </div>
-      <div class="skill-group reveal">
-        <h3>Business Analysis &amp; Quality</h3>
-        <div class="tags"><span class="tag">Business Analysis</span><span class="tag">Requirements Gathering</span><span class="tag">Business Process Re-engineering</span><span class="tag">Quality Assurance</span><span class="tag">Software Testing</span><span class="tag">API Testing</span><span class="tag">User Training</span></div>
-      </div>
-      <div class="skill-group reveal">
-        <h3>AI &amp; Automation</h3>
-        <div class="tags"><span class="tag">AI Prompting</span><span class="tag">Prompt Engineering</span><span class="tag">AI-powered Automation</span><span class="tag">AI Adoption &amp; Team Training</span></div>
-      </div>
+    <div data-r>
+      <p class="section-eye">III — Projects</p>
+      <h2 class="section-title">Enterprise<br><em>delivery.</em></h2>
+      <div class="s-rule"></div>
     </div>
-
-    <h3 class="sec-label" style="margin-top:56px">Tools &amp; Technologies</h3>
-    <div class="tools reveal">
-      <div class="tool-row"><h4>AI Tools</h4><div class="tags"><span class="tag">Perplexity Pro</span><span class="tag">Claude</span><span class="tag">ChatGPT</span><span class="tag">Grok</span><span class="tag">Gemini</span><span class="tag">Microsoft Copilot</span></div></div>
-      <div class="tool-row"><h4>Project &amp; Collaboration</h4><div class="tags"><span class="tag">Jira</span><span class="tag">Slack</span><span class="tag">Zoom</span><span class="tag">Microsoft Teams</span><span class="tag">Postman</span></div></div>
-      <div class="tool-row"><h4>Data &amp; BI</h4><div class="tags"><span class="tag">Excel</span><span class="tag">Tableau</span><span class="tag">Power BI</span><span class="tag">MySQL</span></div></div>
-      <div class="tool-row"><h4>Productivity</h4><div class="tags"><span class="tag">Microsoft Office</span><span class="tag">Google Workspace</span></div></div>
-      <div class="tool-row"><h4>Cloud &amp; ERP</h4><div class="tags"><span class="tag">AWS</span><span class="tag">Microsoft Azure</span><span class="tag">SAP Business One</span><span class="tag">Data Transfer Workbench</span></div></div>
+    <div class="proj-list">
+      <div class="proj-item" data-r data-d="1">
+        <div class="proj-num">01</div>
+        <div>
+          <h3 class="proj-name">Tax Calendar</h3>
+          <p class="proj-desc">Enterprise Direct Tax product delivered at BDO India, owned end to end across business analysis, QA and UI/UX with progress reviews alongside domain experts and senior stakeholders.</p>
+          <div class="proj-pills"><span class="pill">Direct Tax</span><span class="pill">Delivery</span><span class="pill">BA</span><span class="pill">QA</span></div>
+        </div>
+        <div class="proj-link">BDO India</div>
+      </div>
+      <div class="proj-item" data-r data-d="2">
+        <div class="proj-num">02</div>
+        <div>
+          <h3 class="proj-name">TDS — Tax Deducted at Source</h3>
+          <p class="proj-desc">Enterprise Direct Tax product delivered at BDO India, with requirements, test design and reporting accelerated through AI-powered workflows.</p>
+          <div class="proj-pills"><span class="pill">Direct Tax</span><span class="pill">Compliance</span><span class="pill">AI Automation</span></div>
+        </div>
+        <div class="proj-link">BDO India</div>
+      </div>
+      <div class="proj-item" data-r data-d="3">
+        <div class="proj-num">03</div>
+        <div>
+          <h3 class="proj-name">Private Client Servicing</h3>
+          <p class="proj-desc">Enterprise advisory product delivered at BDO India, led with a cross-functional team spanning business analysis, quality assurance and UI/UX.</p>
+          <div class="proj-pills"><span class="pill">Advisory</span><span class="pill">Cross-functional</span><span class="pill">UI/UX</span></div>
+        </div>
+        <div class="proj-link">BDO India</div>
+      </div>
+      <div class="proj-item" data-r data-d="4">
+        <div class="proj-num">04</div>
+        <div>
+          <h3 class="proj-name">SAP Business One Implementations</h3>
+          <p class="proj-desc">End-to-end ERP rollouts for manufacturing and trading clients across three firms — requirements, configuration, add-ons, legacy data migration through DTW, and user training.</p>
+          <div class="proj-pills"><span class="pill">SAP B1</span><span class="pill">ERP</span><span class="pill">DTW</span><span class="pill">Training</span></div>
+        </div>
+        <div class="proj-link">2017 — 2022</div>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="credentials">
+<!-- PRODUCT PORTFOLIO -->
+<section id="portfolio">
   <div class="wrap">
-    <div class="sec-label">Credentials</div>
-    <h2 class="sec-title">Certifications &amp; education</h2>
-    <div class="two-col">
-      <ul class="cert-list reveal">
-        <li>SAP Business One Certified Application Associate</li>
-        <li>Certified Business Analyst</li>
-        <li>Certified QA Tester</li>
-        <li><div>AI Fluency: Framework and Foundations<small>Anthropic</small></div></li>
-        <li><div>AI in Action Job Simulation<small>Forage</small></div></li>
-        <li><div>Strategy Consulting Job Simulation<small>BCG (via Forage)</small></div></li>
-      </ul>
-      <div class="edu-card reveal">
-        <span class="yr">CLASS OF 2014</span>
-        <h3>Bachelor of Technology in Computer Science and Engineering</h3>
-        <p>Pacific University, Udaipur, Rajasthan</p>
+    <div data-r>
+      <p class="section-eye">IV — Products</p>
+      <h2 class="section-title">Tax technology<br><em>portfolio.</em></h2>
+      <div class="s-rule"></div>
+      <p class="tools-intro">At BDO India I own delivery across two product families — <strong>Direct Tax &amp; Advisory</strong> and <strong>Indirect Tax (GST) &amp; Compliance</strong> — and bring <strong>AI-powered automation</strong> into how the team analyses, tests and reports.</p>
+    </div>
+    <div class="agent-cards" data-r data-d="1">
+
+      <div class="agent-card">
+        <div class="agent-card-head">
+          <div class="agent-card-num">01</div>
+          <div class="agent-card-label">Direct Tax · Advisory</div>
+        </div>
+        <h3 class="agent-card-title">Direct Tax &amp; Advisory Products</h3>
+        <p class="agent-card-desc">Products serving income-tax and advisory work, delivered with a cross-functional team across business analysis, QA and UI/UX.</p>
+        <div class="agent-card-details">
+          <div class="agent-detail-row"><span class="detail-key">Products</span><span class="detail-val">Private Client Services · Tax Audit Report · TDS · Tax Calendar</span></div>
+          <div class="agent-detail-row"><span class="detail-key">My role</span><span class="detail-val">Delivery ownership · requirements · QA · UI/UX direction · stakeholder reviews</span></div>
+        </div>
+        <div class="agent-pills"><span class="a-pill">Direct Tax</span><span class="a-pill">Advisory</span><span class="a-pill">Delivery</span></div>
+      </div>
+
+      <div class="agent-card">
+        <div class="agent-card-head">
+          <div class="agent-card-num">02</div>
+          <div class="agent-card-label">Indirect Tax · GST · Compliance</div>
+        </div>
+        <h3 class="agent-card-title">Indirect Tax (GST) &amp; Compliance Products</h3>
+        <p class="agent-card-desc">GST and compliance products covering filings, e-invoicing, e-waybills, customs and compliance APIs.</p>
+        <div class="agent-card-details">
+          <div class="agent-detail-row"><span class="detail-key">Products</span><span class="detail-val">E-GST · E-GSP (GST Suvidha Provider) · E-Invoice · E-Waybill · E-Customs · Compliance API</span></div>
+          <div class="agent-detail-row"><span class="detail-key">My role</span><span class="detail-val">Business analysis · QA · API testing · delivery governance</span></div>
+        </div>
+        <div class="agent-pills"><span class="a-pill">GST</span><span class="a-pill">E-Invoice</span><span class="a-pill">Compliance API</span></div>
+      </div>
+
+      <div class="agent-card">
+        <div class="agent-card-head">
+          <div class="agent-card-num">03</div>
+          <div class="agent-card-label">AI Adoption · Team Enablement</div>
+        </div>
+        <h3 class="agent-card-title">AI-Powered Delivery</h3>
+        <p class="agent-card-desc">Introduced AI-powered automation into business analysis and QA workflows, cutting process time by 30%, and trained the team to use AI for better speed, accuracy and productivity.</p>
+        <div class="agent-card-details">
+          <div class="agent-detail-row"><span class="detail-key">Used for</span><span class="detail-val">Research · requirement drafting · test case design · reporting</span></div>
+          <div class="agent-detail-row"><span class="detail-key">Tools</span><span class="detail-val">Perplexity Pro · Claude · ChatGPT · Grok · Gemini · Microsoft Copilot</span></div>
+          <div class="agent-detail-row"><span class="detail-key">Result</span><span class="detail-val">30% reduction in process time</span></div>
+        </div>
+        <div class="agent-pills"><span class="a-pill">Prompt Engineering</span><span class="a-pill">Automation</span><span class="a-pill">Team Training</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <div data-r>
+      <p class="section-eye">V — Skills</p>
+      <h2 class="section-title">Tools &amp;<br><em>disciplines.</em></h2>
+      <div class="s-rule"></div>
+    </div>
+    <div class="skills-grid" data-r data-d="1">
+      <div class="skill-row">
+        <div class="sk-cat">Management</div><div class="sk-name">Delivery</div>
+        <div class="sk-tags"><span class="sk-tag">Project Management</span><span class="sk-tag">Program Management</span><span class="sk-tag">Project Planning</span><span class="sk-tag">Scope Management</span><span class="sk-tag">Timeline Management</span><span class="sk-tag">Risk Management</span><span class="sk-tag">Resource Management</span><span class="sk-tag">Budget Management</span><span class="sk-tag">Delivery Governance</span><span class="sk-tag">Performance Reporting</span></div>
+      </div>
+      <div class="skill-row">
+        <div class="sk-cat">Leadership</div><div class="sk-name">People</div>
+        <div class="sk-tags"><span class="sk-tag">Team Leadership</span><span class="sk-tag">People Management</span><span class="sk-tag">Mentoring &amp; Coaching</span><span class="sk-tag">Cross-functional Collaboration</span><span class="sk-tag">Stakeholder Management</span><span class="sk-tag">Change Management</span><span class="sk-tag">Strategic Planning</span></div>
+      </div>
+      <div class="skill-row">
+        <div class="sk-cat">Analysis &amp; QA</div><div class="sk-name">Quality</div>
+        <div class="sk-tags"><span class="sk-tag">Business Analysis</span><span class="sk-tag">Requirements Gathering</span><span class="sk-tag">Process Re-engineering</span><span class="sk-tag">Quality Assurance</span><span class="sk-tag">Software Testing</span><span class="sk-tag">API Testing</span><span class="sk-tag">User Training</span></div>
+      </div>
+      <div class="skill-row">
+        <div class="sk-cat">AI &amp; Automation</div><div class="sk-name">Intelligence</div>
+        <div class="sk-tags"><span class="sk-tag">AI Prompting</span><span class="sk-tag">Prompt Engineering</span><span class="sk-tag">AI-powered Automation</span><span class="sk-tag">AI Adoption &amp; Training</span><span class="sk-tag">Perplexity Pro</span><span class="sk-tag">Claude</span><span class="sk-tag">ChatGPT</span><span class="sk-tag">Grok</span><span class="sk-tag">Gemini</span><span class="sk-tag">Copilot</span></div>
+      </div>
+      <div class="skill-row">
+        <div class="sk-cat">Collaboration</div><div class="sk-name">Workflow</div>
+        <div class="sk-tags"><span class="sk-tag">Jira</span><span class="sk-tag">Slack</span><span class="sk-tag">Zoom</span><span class="sk-tag">Microsoft Teams</span><span class="sk-tag">Postman</span><span class="sk-tag">Microsoft Office</span><span class="sk-tag">Google Workspace</span></div>
+      </div>
+      <div class="skill-row">
+        <div class="sk-cat">Data &amp; BI</div><div class="sk-name">Insight</div>
+        <div class="sk-tags"><span class="sk-tag">Excel</span><span class="sk-tag">Tableau</span><span class="sk-tag">Power BI</span><span class="sk-tag">MySQL</span></div>
+      </div>
+      <div class="skill-row">
+        <div class="sk-cat">Cloud &amp; ERP</div><div class="sk-name">Platforms</div>
+        <div class="sk-tags"><span class="sk-tag">SAP Business One</span><span class="sk-tag">Data Transfer Workbench</span><span class="sk-tag">AWS</span><span class="sk-tag">Microsoft Azure</span></div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="contact" class="contact">
+<!-- CERTIFICATIONS -->
+<section id="certs">
   <div class="wrap">
-    <div class="sec-label">Contact</div>
-    <h2 class="sec-title">Let's talk delivery.</h2>
-    <p>Hiring a Project, Program or Delivery Manager? I'd be glad to hear about the role.</p>
-    <div class="hero-ctas">
-      <a class="btn btn-primary" href="mailto:sujaljavia.sj@gmail.com">sujaljavia.sj@gmail.com</a>
-      <a class="btn btn-ghost" href="https://www.linkedin.com/in/SujalJavia" target="_blank" rel="noopener">linkedin.com/in/SujalJavia</a>
+    <div data-r style="text-align:center;">
+      <p class="section-eye">VI — Certifications</p>
+      <h2 class="section-title">Verified<br><em>credentials.</em></h2>
+      <div class="s-rule center"></div>
+    </div>
+    <div class="certs-list" data-r data-d="1">
+      <div class="cert-row">
+        <div class="cert-row-num">01</div>
+        <div><div class="cert-row-name">SAP Business One Certified Application Associate</div><div class="cert-row-issuer">SAP</div></div>
+        <div class="cert-row-date">Certified</div>
+      </div>
+      <div class="cert-row">
+        <div class="cert-row-num">02</div>
+        <div><div class="cert-row-name">Certified Business Analyst</div><div class="cert-row-issuer">Business Analysis</div></div>
+        <div class="cert-row-date">Certified</div>
+      </div>
+      <div class="cert-row">
+        <div class="cert-row-num">03</div>
+        <div><div class="cert-row-name">Certified QA Tester</div><div class="cert-row-issuer">Quality Assurance</div></div>
+        <div class="cert-row-date">Certified</div>
+      </div>
+      <div class="cert-row">
+        <div class="cert-row-num">04</div>
+        <div><div class="cert-row-name">AI Fluency: Framework and Foundations</div><div class="cert-row-issuer">Anthropic</div></div>
+        <div class="cert-row-date">Completed</div>
+      </div>
+      <div class="cert-row">
+        <div class="cert-row-num">05</div>
+        <div><div class="cert-row-name">AI in Action Job Simulation</div><div class="cert-row-issuer">Forage</div></div>
+        <div class="cert-row-date">Completed</div>
+      </div>
+      <div class="cert-row">
+        <div class="cert-row-num">06</div>
+        <div><div class="cert-row-name">Strategy Consulting Job Simulation</div><div class="cert-row-issuer">BCG · Forage</div></div>
+        <div class="cert-row-date">Completed</div>
+      </div>
+    </div>
+    <div class="edu-block" data-r data-d="2">
+      <p class="section-eye">Education</p>
+      <div class="edu-degree">Bachelor of Technology<br><em>Computer Science &amp; Engineering</em></div>
+      <div class="edu-meta">Pacific University · Udaipur, Rajasthan · 2014</div>
     </div>
   </div>
 </section>
 
-<footer>© <span id="yr"></span> Sujal Javia · Ahmedabad, India</footer>
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div data-r style="text-align:center;">
+      <p class="section-eye">VII — Contact</p>
+      <h2 class="section-title">Let's deliver<br><em>something great.</em></h2>
+      <div class="s-rule center"></div>
+      <p class="contact-sub">Open to Project Manager, Program Manager and Delivery Manager roles.</p>
+    </div>
+    <div class="contact-grid" data-r data-d="1">
+      <a href="mailto:sujaljavia.sj@gmail.com" class="c-item">
+        <div class="c-type">Email</div><div class="c-val">sujaljavia.sj@gmail.com</div><span class="c-arr">↗</span>
+      </a>
+      <a href="https://www.linkedin.com/in/SujalJavia" target="_blank" rel="noopener" class="c-item">
+        <div class="c-type">LinkedIn</div><div class="c-val">@SujalJavia</div><span class="c-arr">↗</span>
+      </a>
+      <a href="Sujal_Javia_Resume.pdf" download class="c-item">
+        <div class="c-type">Résumé</div><div class="c-val">Download PDF</div><span class="c-arr">↓</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Sujal Javia</p>
+  <p>Ahmedabad, Gujarat, India</p>
+  <p>Hosted on GitHub Pages</p>
+</footer>
 
 <script>
-  document.getElementById('yr').textContent = new Date().getFullYear();
-  const btn = document.querySelector('.menu-btn'), links = document.querySelector('.nav-links');
-  btn.addEventListener('click', () => {
-    const open = links.classList.toggle('open');
-    btn.setAttribute('aria-expanded', open);
-  });
-  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
-  const io = new IntersectionObserver(entries => entries.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-  }), { threshold: 0.12 });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  const io=new IntersectionObserver(entries=>{
+    entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}});
+  },{threshold:.08});
+  document.querySelectorAll('[data-r]').forEach(el=>io.observe(el));
+
+  const hb=document.getElementById('hamburger'), dr=document.getElementById('nav-drawer');
+  if(hb&&dr){
+    dr.style.display='flex';
+    hb.addEventListener('click',()=>{hb.classList.toggle('open');dr.classList.toggle('open');});
+    document.querySelectorAll('.drawer-link').forEach(l=>l.addEventListener('click',()=>{hb.classList.remove('open');dr.classList.remove('open');}));
+  }
 </script>
 </body>
 </html>
